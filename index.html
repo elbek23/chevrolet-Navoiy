@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevrolet - Найди свой путь</title>
+    <script type="text/javascript" nonce="6a7a56ef5ccd49bb89e62b0f770" src="//local.adguard.org?ts=1756800727208&amp;type=content-script&amp;dmn=bmb46datpxweedjf.canva-hosted-embed.com&amp;pth=%2Fcodelet%2FAAEAEGJtYjQ2ZGF0cHh3ZWVkamYAAAAAAZkO0e9p5dXnHYYCGOnHTybOMccYDm1gq368tTSG0duvQSjAnd8%2Findex.html&amp;app=chrome.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1"></script>
+<script type="text/javascript" nonce="6a7a56ef5ccd49bb89e62b0f770" src="//local.adguard.org?ts=1756800727208&amp;name=AdGuard%20Assistant&amp;name=AdGuard%20Extra&amp;name=AdGuard%20Popup%20Blocker&amp;type=user-script"></script><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .chevrolet-gold { color: #f59e0b; }
+        .section-fade { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+        .section-fade.visible { opacity: 1; transform: translateY(0); }
+        .model-card { background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-10 h-10 chevrolet-gold" viewBox="0 0 100 100" fill="currentColor">
+                        <path d="M50 10 L70 30 L50 50 L30 30 Z"/>
+                        <path d="M50 50 L70 70 L50 90 L30 70 Z"/>
+                        <rect x="45" y="25" width="10" height="50" fill="currentColor"/>
+                    </svg>
+                    <h1 class="text-2xl font-bold chevrolet-gold">Chevrolet</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#models" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Модели</a>
+                    <a href="#features" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Особенности</a>
+                    <a href="#comparison" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Сравнение</a>
+                    <a href="#contact" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Контакты</a>
+                </div>
+                <button class="md:hidden text-gray-700" onclick="toggleMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl md:text-6xl font-bold mb-6">Найди свой путь</h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">Откройте для себя линейку Chevrolet - надежность, стиль и производительность</p>
+            <button onclick="scrollToSection('models')" class="bg-white text-yellow-600 px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-colors shadow-lg">
+                Посмотреть модели
+            </button>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-fade">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">Наша линейка</h3>
+                <p class="text-xl text-gray-600">Выберите Chevrolet, который подходит именно вам</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Malibu -->
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center">
+                        <img src="./maxresdefault.jpg" alt="">
+                        <svg class="w-24 h-16 text-white" viewBox="0 0 120 60" fill="currentColor">
+                            <rect x="10" y="25" width="100" height="20" rx="10"/>
+                            <circle cx="25" cy="50" r="8"/>
+                            <circle cx="95" cy="50" r="8"/>
+                            <rect x="20" y="15" width="80" height="15" rx="5"/>
+                            <text x="60" y="35" text-anchor="middle" class="text-xs font-bold">MALIBU</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Malibu</h4>
+                        <p class="text-gray-600 mb-4">Элегантный седан среднего класса с современными технологиями</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 1,890,000 ₽</span>
+                            <button onclick="showModelDetails('malibu')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+       
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center">
+                        <svg class="w-28 h-20 text-white" viewBox="0 0 140 80" fill="currentColor">
+                            <img src="./3-7.jpg" alt="">
+                            <rect x="10" y="30" width="120" height="25" rx="12"/>
+                            <circle cx="30" cy="65" r="10"/>
+                            <circle cx="110" cy="65" r="10"/>
+                            <rect x="25" y="15" width="90" height="20" rx="8"/>
+                            <text x="70" y="45" text-anchor="middle" class="text-xs font-bold">TRAVERSE</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Traverse</h4>
+                        <p class="text-gray-600 mb-4">Просторный 7-местный внедорожник для больших семей</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 3,290,000 ₽</span>
+                            <button onclick="showModelDetails('traverse')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+    
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-green-600 to-green-800 flex items-center justify-center">
+                        <svg class="w-26 h-18 text-white" viewBox="0 0 130 70" fill="currentColor">
+                            <img src="./scale_1200.jpg" alt="">
+                            <rect x="15" y="28" width="100" height="22" rx="11"/>
+                            <circle cx="30" cy="60" r="9"/>
+                            <circle cx="100" cy="60" r="9"/>
+                            <rect x="25" y="18" width="80" height="15" rx="7"/>
+                            <text x="65" y="42" text-anchor="middle" class="text-xs font-bold">EQUINOX</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Equinox</h4>
+                        <p class="text-gray-600 mb-4">Компактный кроссовер с отличной топливной экономичностью</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 2,490,000 ₽</span>
+                            <button onclick="showModelDetails('equinox')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center">
+                        <svg class="w-24 h-16 text-white" viewBox="0 0 120 60" fill="currentColor">
+                            <img src="./df4e1ccs-960.jpg" alt="">
+                            <rect x="10" y="25" width="100" height="20" rx="10"/>
+                            <circle cx="25" cy="50" r="8"/>
+                            <circle cx="95" cy="50" r="8"/>
+                            <rect x="20" y="15" width="80" height="15" rx="5"/>
+                            <text x="60" y="35" text-anchor="middle" class="text-xs font-bold">jentra</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">jentra</h4>
+                        <p class="text-gray-600 mb-4">Стильный и экономичный седан с современным дизайном</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 1,690,000 ₽</span>
+                            <button onclick="showModelDetails('elantra')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+    
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-purple-600 to-purple-800 flex items-center justify-center">
+                        <svg class="w-24 h-16 text-white" viewBox="0 0 120 60" fill="currentColor">
+                            <img src="./7i3NzTnXHxh4JSfDHn_s2wVLSPOlWH7XtscAp94dznrmUYuByRh9u_bUyx0KbuoSgeiYKYtCUmRnItCZEGy1DfZse-0.jpg" alt="">
+                            <rect x="10" y="25" width="100" height="20" rx="10"/>
+                            <circle cx="25" cy="50" r="8"/>
+                            <circle cx="95" cy="50" r="8"/>
+                            <rect x="20" y="15" width="80" height="15" rx="5"/>
+                            <text x="60" y="35" text-anchor="middle" class="text-xs font-bold">COBALT</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Cobalt</h4>
+                        <p class="text-gray-600 mb-4">Доступный и надежный седан для ежедневного использования</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 1,290,000 ₽</span>
+                            <button onclick="showModelDetails('cobalt')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+        
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-teal-600 to-teal-800 flex items-center justify-center">
+                        <svg class="w-24 h-16 text-white" viewBox="0 0 120 60" fill="currentColor">
+                            <img src="./maxresdefault (1).jpg" alt="">
+                            <rect x="10" y="25" width="100" height="20" rx="10"/>
+                            <circle cx="25" cy="50" r="8"/>
+                            <circle cx="95" cy="50" r="8"/>
+                            <rect x="20" y="15" width="80" height="15" rx="5"/>
+                            <text x="60" y="35" text-anchor="middle" class="text-xs font-bold">ONIX</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Onix</h4>
+                        <p class="text-gray-600 mb-4">Компактный хэтчбек с отличным соотношением цена-качество</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 990,000 ₽</span>
+                            <button onclick="showModelDetails('onix')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+       
+                <div class="model-card rounded-2xl shadow-lg overflow-hidden card-hover section-fade">
+                    <div class="h-48 bg-gradient-to-br from-orange-600 to-orange-800 flex items-center justify-center">
+                        <svg class="w-26 h-18 text-white" viewBox="0 0 130 70" fill="currentColor">
+                            <img src="./93251da948ab5365194be8151dc1fc24.jpeg" alt="">
+                            <rect x="15" y="28" width="100" height="22" rx="11"/>
+                            <circle cx="30" cy="60" r="9"/>
+                            <circle cx="100" cy="60" r="9"/>
+                            <rect x="25" y="18" width="80" height="15" rx="7"/>
+                            <text x="65" y="42" text-anchor="middle" class="text-xs font-bold">Tracker</text>
+                        </svg>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">Chevrolet Tracker</h4>
+                        <p class="text-gray-600 mb-4">Молодежный кроссовер с ярким дизайном и технологиями</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold chevrolet-gold">от 1,790,000 ₽</span>
+                            <button onclick="showModelDetails('tracker')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="features" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-fade">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">Почему выбирают Chevrolet</h3>
+                <p class="text-xl text-gray-600">Преимущества, которые делают нас особенными</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center section-fade">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🛡️</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Надежность</h4>
+                    <p class="text-gray-600">Проверенное качество и долговечность каждого автомобиля</p>
+                </div>
+                
+                <div class="text-center section-fade">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">💰</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Доступность</h4>
+                    <p class="text-gray-600">Отличное соотношение цены и качества для каждого бюджета</p>
+                </div>
+                
+                <div class="text-center section-fade">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🔧</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Сервис</h4>
+                    <p class="text-gray-600">Широкая сеть сервисных центров и доступные запчасти</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="comparison" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 section-fade">
+                <h3 class="text-4xl font-bold text-gray-800 mb-4">Сравнение моделей</h3>
+                <p class="text-xl text-gray-600">Найдите идеальный автомобиль для ваших потребностей</p>
+            </div>
+            
+            <div class="overflow-x-auto section-fade">
+                <table class="w-full bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <thead class="bg-yellow-500 text-white">
+                        <tr>
+                            <th class="px-6 py-4 text-left">Модель</th>
+                            <th class="px-6 py-4 text-center">Тип</th>
+                            <th class="px-6 py-4 text-center">Цена от</th>
+                            <th class="px-6 py-4 text-center">Расход</th>
+                            <th class="px-6 py-4 text-center">Места</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Onix</td>
+                            <td class="px-6 py-4 text-center">turbo</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">990,000 ₽</td>
+                            <td class="px-6 py-4 text-center">5.8 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Cobalt</td>
+                            <td class="px-6 py-4 text-center">cobalt</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">1,290,000 ₽</td>
+                            <td class="px-6 py-4 text-center">6.2 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">jentra</td>
+                            <td class="px-6 py-4 text-center">jentra</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">1,690,000 ₽</td>
+                            <td class="px-6 py-4 text-center">6.5 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Tracker</td>
+                            <td class="px-6 py-4 text-center">turbo</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">1,790,000 ₽</td>
+                            <td class="px-6 py-4 text-center">7.1 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Malibu</td>
+                            <td class="px-6 py-4 text-center">turbo premier</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">1,890,000 ₽</td>
+                            <td class="px-6 py-4 text-center">7.8 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Equinox</td>
+                            <td class="px-6 py-4 text-center">turbo</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">2,490,000 ₽</td>
+                            <td class="px-6 py-4 text-center">8.2 л/100км</td>
+                            <td class="px-6 py-4 text-center">5</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold">Traverse</td>
+                            <td class="px-6 py-4 text-center">turbo</td>
+                            <td class="px-6 py-4 text-center font-bold chevrolet-gold">3,290,000 ₽</td>
+                            <td class="px-6 py-4 text-center">9.4 л/100км</td>
+                            <td class="px-6 py-4 text-center">7-8</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12 section-fade">
+                <h3 class="text-4xl font-bold mb-4">Свяжитесь с нами</h3>
+                <p class="text-xl text-gray-300">Готовы найти свой идеальный Chevrolet?</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="section-fade">
+                    <h4 class="text-2xl font-bold mb-6">Найдите ближайший дилерский центр</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-3">📍</span>
+                            <span>Navoiy </span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-3">📞</span>
+                            <span>+998 50-075-72-50</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-3">✉️</span>
+                            <span>info@chevrolet-Navoiy.uz</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-3">🕒</span>
+                            <span>Пн-Вс: 9:00 - 21:00</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-fade">
+                    <div class="bg-gray-800 p-6 rounded-2xl">
+                        <h4 class="text-xl font-bold mb-4">Запишитесь на тест-драйв</h4>
+                        <p class="text-gray-300 mb-4">Выберите модель и испытайте её на дороге</p>
+                        <div class="bg-yellow-100 border border-yellow-400 text-yellow-800 px-4 py-3 rounded-lg">
+                            <p class="text-sm"><strong>Демо-форма:</strong> Это образец формы. В реальном приложении здесь была бы рабочая форма записи на тест-драйв.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8 text-yellow-400" viewBox="0 0 100 100" fill="currentColor">
+                            <path d="M50 10 L70 30 L50 50 L30 30 Z"/>
+                            <path d="M50 50 L70 70 L50 90 L30 70 Z"/>
+                            <rect x="45" y="25" width="10" height="50" fill="currentColor"/>
+                        </svg>
+                        <span class="text-xl font-bold">Chevrolet</span>
+                    </div>
+                    <p class="text-gray-400">Найди свой путь с 2025</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-4">Модели</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">turbo</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">premier</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">xl</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-4">Сервис</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Техобслуживание</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Запчасти</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Гарантия</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-4">Следите за нами</h5>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">VK</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">Instagram</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Chevrolet. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="modelModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 id="modalTitle" class="text-3xl font-bold text-gray-800"></h3>
+                    <button onclick="closeModal()" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+                </div>
+                <div id="modalContent" class="space-y-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+
+        document.querySelectorAll('.section-fade').forEach(section => {
+            observer.observe(section);
+        });
+
+   
+        const modelData = {
+            'malibu': {
+                title: 'Chevrolet Malibu',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 1.5L Turbo</li>
+                                <li><strong>Мощность:</strong> 163 л.с.</li>
+                                <li><strong>Коробка:</strong> CVT</li>
+                                <li><strong>Расход топлива:</strong> 7.8 л/100км</li>
+                                <li><strong>Привод:</strong> Передний</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Мультимедиа система MyLink</li>
+                                <li>• Камера заднего вида</li>
+                                <li>• Система контроля слепых зон</li>
+                                <li>• Климат-контроль</li>
+                                <li>• Кожаная отделка салона</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 1,890,000 ₽</strong> - элегантный седан для деловых людей и семей.</p>
+                    </div>
+                `
+            },
+            'traverse': {
+                title: 'Chevrolet Traverse',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 3.6L V6</li>
+                                <li><strong>Мощность:</strong> 310 л.с.</li>
+                                <li><strong>Коробка:</strong> 9-ст. автомат</li>
+                                <li><strong>Расход топлива:</strong> 9.4 л/100км</li>
+                                <li><strong>Привод:</strong> Полный AWD</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• 7-8 посадочных мест</li>
+                                <li>• Панорамная крыша</li>
+                                <li>• Система безопасности Teen Driver</li>
+                                <li>• Беспроводная зарядка телефона</li>
+                                <li>• Премиальная аудиосистема Bose</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 3,290,000 ₽</strong> - идеальный выбор для больших семей и путешествий.</p>
+                    </div>
+                `
+            },
+            'equinox': {
+                title: 'Chevrolet Equinox',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 1.5L Turbo</li>
+                                <li><strong>Мощность:</strong> 170 л.с.</li>
+                                <li><strong>Коробка:</strong> 6-ст. автомат</li>
+                                <li><strong>Расход топлива:</strong> 8.2 л/100км</li>
+                                <li><strong>Привод:</strong> Передний/Полный</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Система OnStar с 4G LTE Wi-Fi</li>
+                                <li>• Автоматическое экстренное торможение</li>
+                                <li>• Система удержания в полосе</li>
+                                <li>• Подогрев сидений</li>
+                                <li>• Электропривод багажника</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 2,490,000 ₽</strong> - компактный кроссовер с большими возможностями.</p>
+                    </div>
+                `
+            },
+            'elantra': {
+                title: 'Hyundai Elantra',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 2.0L MPI</li>
+                                <li><strong>Мощность:</strong> 149 л.с.</li>
+                                <li><strong>Коробка:</strong> CVT/6МТ</li>
+                                <li><strong>Расход топлива:</strong> 6.5 л/100км</li>
+                                <li><strong>Привод:</strong> Передний</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Система Hyundai SmartSense</li>
+                                <li>• Цифровая приборная панель</li>
+                                <li>• Беспроводная зарядка</li>
+                                <li>• Система мониторинга слепых зон</li>
+                                <li>• Подогрев руля и сидений</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 1,690,000 ₽</strong> - стильный седан с передовыми технологиями.</p>
+                    </div>
+                `
+            },
+            'cobalt': {
+                title: 'Chevrolet Cobalt',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 1.5L</li>
+                                <li><strong>Мощность:</strong> 106 л.с.</li>
+                                <li><strong>Коробка:</strong> 5МТ/6АТ</li>
+                                <li><strong>Расход топлива:</strong> 6.2 л/100км</li>
+                                <li><strong>Привод:</strong> Передний</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Просторный салон</li>
+                                <li>• Система MyLink</li>
+                                <li>• Кондиционер</li>
+                                <li>• ABS и система стабилизации</li>
+                                <li>• Электростеклоподъемники</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 1,290,000 ₽</strong> - надежный и доступный седан для каждого дня.</p>
+                    </div>
+                `
+            },
+            'onix': {
+                title: 'Chevrolet Onix',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 1.2L</li>
+                                <li><strong>Мощность:</strong> 90 л.с.</li>
+                                <li><strong>Коробка:</strong> 5МТ/6АТ</li>
+                                <li><strong>Расход топлива:</strong> 5.8 л/100км</li>
+                                <li><strong>Привод:</strong> Передний</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Компактные размеры</li>
+                                <li>• Экономичный расход</li>
+                                <li>• Современный дизайн</li>
+                                <li>• Удобная парковка в городе</li>
+                                <li>• Доступная цена владения</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 990,000 ₽</strong> - идеальный городской автомобиль для молодых водителей.</p>
+                    </div>
+                `
+            },
+            'tracker': {
+                title: 'Chevrolet Tracker',
+                content: `
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Характеристики</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><strong>Двигатель:</strong> 1.2L Turbo</li>
+                                <li><strong>Мощность:</strong> 132 л.с.</li>
+                                <li><strong>Коробка:</strong> CVT</li>
+                                <li><strong>Расход топлива:</strong> 7.1 л/100км</li>
+                                <li><strong>Привод:</strong> Передний</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-3">Особенности</h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li>• Яркий молодежный дизайн</li>
+                                <li>• Система MyLink с Apple CarPlay</li>
+                                <li>• Камера заднего вида</li>
+                                <li>• Увеличенный клиренс</li>
+                                <li>• Спортивная подвеска</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg">
+                        <p class="text-yellow-800"><strong>Цена от 1,790,000 ₽</strong> - стильный кроссовер для активной молодежи.</p>
+                    </div>
+                `
+            }
+        };
+
+
+        function showModelDetails(modelId) {
+            const modal = document.getElementById('modelModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            const data = modelData[modelId];
+            if (data) {
+                title.textContent = data.title;
+                content.innerHTML = data.content;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+
+        function closeModal() {
+            const modal = document.getElementById('modelModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+
+        document.getElementById('modelModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+      
+        function toggleMenu() {
+            alert('Мобильное меню - в полной версии здесь будет выпадающее меню');
+        }
+
+     
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'978bd6f5505dd207',t:'MTc1NjgwMzg2NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
